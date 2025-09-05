@@ -1,0 +1,1539 @@
+[
+  {
+    "iata": "MEX",
+    "icao": "MMMX",
+    "name": "Mexico City Intl",
+    "city": "Ciudad de México",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "NLU",
+    "icao": "MMSM",
+    "name": "Felipe Ángeles (AIFA)",
+    "city": "Zumpango",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "CUN", "icao": "MMUN", "name": "Cancún", "city": "Cancún", "country": "Mexico", "lat": null, "lon": null },
+  {
+    "iata": "GDL",
+    "icao": "MMGL",
+    "name": "Guadalajara",
+    "city": "Guadalajara",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MTY",
+    "icao": "MMMY",
+    "name": "Monterrey",
+    "city": "Monterrey",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TIJ",
+    "icao": "MMTJ",
+    "name": "Tijuana",
+    "city": "Tijuana",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "QRO",
+    "icao": "MMQT",
+    "name": "Querétaro",
+    "city": "Querétaro",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "MID", "icao": "MMMD", "name": "Mérida", "city": "Mérida", "country": "Mexico", "lat": null, "lon": null },
+  {
+    "iata": "PVR",
+    "icao": "MMPR",
+    "name": "Puerto Vallarta",
+    "city": "Puerto Vallarta",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SJD",
+    "icao": "MMSD",
+    "name": "San José del Cabo",
+    "city": "Los Cabos",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HMO",
+    "icao": "MMHO",
+    "name": "Hermosillo",
+    "city": "Hermosillo",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CUL",
+    "icao": "MMCL",
+    "name": "Culiacán",
+    "city": "Culiacán",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BJX",
+    "icao": "MMLO",
+    "name": "León/Del Bajío",
+    "city": "León",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "TLC", "icao": "MMTO", "name": "Toluca", "city": "Toluca", "country": "Mexico", "lat": null, "lon": null },
+  {
+    "iata": "HUX",
+    "icao": "MMBT",
+    "name": "Huatulco",
+    "city": "Huatulco",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "OAX", "icao": "MMOX", "name": "Oaxaca", "city": "Oaxaca", "country": "Mexico", "lat": null, "lon": null },
+  {
+    "iata": "VER",
+    "icao": "MMVR",
+    "name": "Veracruz",
+    "city": "Veracruz",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TAM",
+    "icao": "MMTM",
+    "name": "Tampico",
+    "city": "Tampico",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CUU",
+    "icao": "MMCU",
+    "name": "Chihuahua",
+    "city": "Chihuahua",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ZCL",
+    "icao": "MMZC",
+    "name": "Zacatecas",
+    "city": "Zacatecas",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SLP",
+    "icao": "MMSP",
+    "name": "San Luis Potosí",
+    "city": "San Luis Potosí",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TRC",
+    "icao": "MMTC",
+    "name": "Torreón",
+    "city": "Torreón",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MLM",
+    "icao": "MMMM",
+    "name": "Morelia",
+    "city": "Morelia",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ZIH",
+    "icao": "MMZH",
+    "name": "Ixtapa/Zihuatanejo",
+    "city": "Zihuatanejo",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CZM",
+    "icao": "MMCZ",
+    "name": "Cozumel",
+    "city": "Cozumel",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "AGU",
+    "icao": "MMAS",
+    "name": "Aguascalientes",
+    "city": "Aguascalientes",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PXM",
+    "icao": "MMPS",
+    "name": "Puerto Escondido",
+    "city": "Puerto Escondido",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MZT",
+    "icao": "MMMZ",
+    "name": "Mazatlán",
+    "city": "Mazatlán",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "REX",
+    "icao": "MMRX",
+    "name": "Reynosa",
+    "city": "Reynosa",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MXL",
+    "icao": "MMML",
+    "name": "Mexicali",
+    "city": "Mexicali",
+    "country": "Mexico",
+    "lat": null,
+    "lon": null
+  },
+
+  {
+    "iata": "JFK",
+    "icao": "KJFK",
+    "name": "New York JFK",
+    "city": "New York",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "EWR",
+    "icao": "KEWR",
+    "name": "Newark",
+    "city": "Newark",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "LGA",
+    "icao": "KLGA",
+    "name": "LaGuardia",
+    "city": "New York",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BOS",
+    "icao": "KBOS",
+    "name": "Boston Logan",
+    "city": "Boston",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PHL",
+    "icao": "KPHL",
+    "name": "Philadelphia",
+    "city": "Philadelphia",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "IAD",
+    "icao": "KIAD",
+    "name": "Washington Dulles",
+    "city": "Washington",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DCA",
+    "icao": "KDCA",
+    "name": "Reagan National",
+    "city": "Washington",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ATL",
+    "icao": "KATL",
+    "name": "Atlanta",
+    "city": "Atlanta",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MIA",
+    "icao": "KMIA",
+    "name": "Miami",
+    "city": "Miami",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "FLL",
+    "icao": "KFLL",
+    "name": "Fort Lauderdale",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MCO",
+    "icao": "KMCO",
+    "name": "Orlando",
+    "city": "Orlando",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TPA",
+    "icao": "KTPA",
+    "name": "Tampa",
+    "city": "Tampa",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CLT",
+    "icao": "KCLT",
+    "name": "Charlotte",
+    "city": "Charlotte",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BWI",
+    "icao": "KBWI",
+    "name": "Baltimore",
+    "city": "Baltimore",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ORD",
+    "icao": "KORD",
+    "name": "Chicago O'Hare",
+    "city": "Chicago",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MDW",
+    "icao": "KMDW",
+    "name": "Chicago Midway",
+    "city": "Chicago",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DFW",
+    "icao": "KDFW",
+    "name": "Dallas/Fort Worth",
+    "city": "Dallas",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DAL",
+    "icao": "KDAL",
+    "name": "Dallas Love Field",
+    "city": "Dallas",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "IAH",
+    "icao": "KIAH",
+    "name": "Houston Intercontinental",
+    "city": "Houston",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HOU",
+    "icao": "KHOU",
+    "name": "Houston Hobby",
+    "city": "Houston",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "AUS",
+    "icao": "KAUS",
+    "name": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SAT",
+    "icao": "KSAT",
+    "name": "San Antonio",
+    "city": "San Antonio",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DEN",
+    "icao": "KDEN",
+    "name": "Denver",
+    "city": "Denver",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PHX",
+    "icao": "KPHX",
+    "name": "Phoenix",
+    "city": "Phoenix",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "LAS",
+    "icao": "KLAS",
+    "name": "Las Vegas",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "LAX",
+    "icao": "KLAX",
+    "name": "Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SNA",
+    "icao": "KSNA",
+    "name": "Orange County (SNA)",
+    "city": "Santa Ana",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SAN",
+    "icao": "KSAN",
+    "name": "San Diego",
+    "city": "San Diego",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SFO",
+    "icao": "KSFO",
+    "name": "San Francisco",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "OAK",
+    "icao": "KOAK",
+    "name": "Oakland",
+    "city": "Oakland",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SJC",
+    "icao": "KSJC",
+    "name": "San Jose (CA)",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PDX",
+    "icao": "KPDX",
+    "name": "Portland (OR)",
+    "city": "Portland",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SEA",
+    "icao": "KSEA",
+    "name": "Seattle/Tacoma",
+    "city": "Seattle",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SLC",
+    "icao": "KSLC",
+    "name": "Salt Lake City",
+    "city": "Salt Lake City",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MSP",
+    "icao": "KMSP",
+    "name": "Minneapolis",
+    "city": "Minneapolis",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DTW",
+    "icao": "KDTW",
+    "name": "Detroit",
+    "city": "Detroit",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CLE",
+    "icao": "KCLE",
+    "name": "Cleveland",
+    "city": "Cleveland",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PIT",
+    "icao": "KPIT",
+    "name": "Pittsburgh",
+    "city": "Pittsburgh",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CVG",
+    "icao": "KCVG",
+    "name": "Cincinnati",
+    "city": "Cincinnati",
+    "country": "United States",
+    "lat": null,
+    "lon": null
+  },
+
+  {
+    "iata": "YYZ",
+    "icao": "CYYZ",
+    "name": "Toronto Pearson",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "YTZ",
+    "icao": "CYTZ",
+    "name": "Toronto Billy Bishop",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "YUL",
+    "icao": "CYUL",
+    "name": "Montréal Trudeau",
+    "city": "Montréal",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "YVR",
+    "icao": "CYVR",
+    "name": "Vancouver",
+    "city": "Vancouver",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "YYC",
+    "icao": "CYYC",
+    "name": "Calgary",
+    "city": "Calgary",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "YEG",
+    "icao": "CYEG",
+    "name": "Edmonton",
+    "city": "Edmonton",
+    "country": "Canada",
+    "lat": null,
+    "lon": null
+  },
+
+  {
+    "iata": "BOG",
+    "icao": "SKBO",
+    "name": "Bogotá El Dorado",
+    "city": "Bogotá",
+    "country": "Colombia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MDE",
+    "icao": "SKRG",
+    "name": "Medellín JMC",
+    "city": "Rionegro",
+    "country": "Colombia",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "CLO", "icao": "SKCL", "name": "Cali", "city": "Cali", "country": "Colombia", "lat": null, "lon": null },
+  {
+    "iata": "CTG",
+    "icao": "SKCG",
+    "name": "Cartagena",
+    "city": "Cartagena",
+    "country": "Colombia",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "LIM", "icao": "SPJC", "name": "Lima", "city": "Lima", "country": "Peru", "lat": null, "lon": null },
+  { "iata": "CUZ", "icao": "SPZO", "name": "Cusco", "city": "Cusco", "country": "Peru", "lat": null, "lon": null },
+  {
+    "iata": "SCL",
+    "icao": "SCEL",
+    "name": "Santiago",
+    "city": "Santiago",
+    "country": "Chile",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "EZE",
+    "icao": "SAEZ",
+    "name": "Buenos Aires Ezeiza",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "AEP",
+    "icao": "SABE",
+    "name": "Buenos Aires Aeroparque",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "COR",
+    "icao": "SACO",
+    "name": "Córdoba",
+    "city": "Córdoba",
+    "country": "Argentina",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MDZ",
+    "icao": "SAME",
+    "name": "Mendoza",
+    "city": "Mendoza",
+    "country": "Argentina",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MVD",
+    "icao": "SUMU",
+    "name": "Montevideo",
+    "city": "Montevideo",
+    "country": "Uruguay",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "GRU",
+    "icao": "SBGR",
+    "name": "São Paulo Guarulhos",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CGH",
+    "icao": "SBSP",
+    "name": "São Paulo Congonhas",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "VCP",
+    "icao": "SBKP",
+    "name": "Campinas Viracopos",
+    "city": "Campinas",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "GIG",
+    "icao": "SBGL",
+    "name": "Rio de Janeiro Galeão",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SDU",
+    "icao": "SBRJ",
+    "name": "Rio Santos Dumont",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BSB",
+    "icao": "SBBR",
+    "name": "Brasilia",
+    "city": "Brasilia",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SSA",
+    "icao": "SBSV",
+    "name": "Salvador",
+    "city": "Salvador",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "REC", "icao": "SBRF", "name": "Recife", "city": "Recife", "country": "Brazil", "lat": null, "lon": null },
+  {
+    "iata": "FOR",
+    "icao": "SBFZ",
+    "name": "Fortaleza",
+    "city": "Fortaleza",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "POA",
+    "icao": "SBPA",
+    "name": "Porto Alegre",
+    "city": "Porto Alegre",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CWB",
+    "icao": "SBCT",
+    "name": "Curitiba",
+    "city": "Curitiba",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "FLN",
+    "icao": "SBFL",
+    "name": "Florianópolis",
+    "city": "Florianópolis",
+    "country": "Brazil",
+    "lat": null,
+    "lon": null
+  },
+
+  {
+    "iata": "MAD",
+    "icao": "LEMD",
+    "name": "Madrid Barajas",
+    "city": "Madrid",
+    "country": "Spain",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BCN",
+    "icao": "LEBL",
+    "name": "Barcelona El Prat",
+    "city": "Barcelona",
+    "country": "Spain",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "AGP", "icao": "LEMG", "name": "Málaga", "city": "Málaga", "country": "Spain", "lat": null, "lon": null },
+  { "iata": "SVQ", "icao": "LEZL", "name": "Sevilla", "city": "Sevilla", "country": "Spain", "lat": null, "lon": null },
+  {
+    "iata": "PMI",
+    "icao": "LEPA",
+    "name": "Palma de Mallorca",
+    "city": "Palma",
+    "country": "Spain",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "IBZ", "icao": "LEIB", "name": "Ibiza", "city": "Ibiza", "country": "Spain", "lat": null, "lon": null },
+  {
+    "iata": "LIS",
+    "icao": "LPPT",
+    "name": "Lisboa",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "OPO", "icao": "LPPR", "name": "Porto", "city": "Porto", "country": "Portugal", "lat": null, "lon": null },
+  { "iata": "FAO", "icao": "LPFR", "name": "Faro", "city": "Faro", "country": "Portugal", "lat": null, "lon": null },
+  {
+    "iata": "LHR",
+    "icao": "EGLL",
+    "name": "London Heathrow",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "LGW",
+    "icao": "EGKK",
+    "name": "London Gatwick",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MAN",
+    "icao": "EGCC",
+    "name": "Manchester",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CDG",
+    "icao": "LFPG",
+    "name": "Paris CDG",
+    "city": "Paris",
+    "country": "France",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ORY",
+    "icao": "LFPO",
+    "name": "Paris Orly",
+    "city": "Paris",
+    "country": "France",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "AMS",
+    "icao": "EHAM",
+    "name": "Amsterdam",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "FRA",
+    "icao": "EDDF",
+    "name": "Frankfurt",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "MUC", "icao": "EDDM", "name": "Munich", "city": "Munich", "country": "Germany", "lat": null, "lon": null },
+  {
+    "iata": "BER",
+    "icao": "EDDB",
+    "name": "Berlin BER",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DUS",
+    "icao": "EDDL",
+    "name": "Düsseldorf",
+    "city": "Düsseldorf",
+    "country": "Germany",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "FCO",
+    "icao": "LIRF",
+    "name": "Roma Fiumicino",
+    "city": "Rome",
+    "country": "Italy",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MXP",
+    "icao": "LIMC",
+    "name": "Milán Malpensa",
+    "city": "Milan",
+    "country": "Italy",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "VCE", "icao": "LIPZ", "name": "Venecia", "city": "Venice", "country": "Italy", "lat": null, "lon": null },
+  { "iata": "ATH", "icao": "LGAV", "name": "Atenas", "city": "Athens", "country": "Greece", "lat": null, "lon": null },
+  {
+    "iata": "ZRH",
+    "icao": "LSZH",
+    "name": "Zúrich",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "GVA",
+    "icao": "LSGG",
+    "name": "Ginebra",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "VIE", "icao": "LOWW", "name": "Viena", "city": "Vienna", "country": "Austria", "lat": null, "lon": null },
+  {
+    "iata": "CPH",
+    "icao": "EKCH",
+    "name": "Copenhague",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ARN",
+    "icao": "ESSA",
+    "name": "Estocolmo Arlanda",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "OSL",
+    "icao": "ENGM",
+    "name": "Oslo Gardermoen",
+    "city": "Oslo",
+    "country": "Norway",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HEL",
+    "icao": "EFHK",
+    "name": "Helsinki",
+    "city": "Helsinki",
+    "country": "Finland",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "WAW",
+    "icao": "EPWA",
+    "name": "Varsovia",
+    "city": "Warsaw",
+    "country": "Poland",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "PRG", "icao": "LKPR", "name": "Praga", "city": "Prague", "country": "Czechia", "lat": null, "lon": null },
+  {
+    "iata": "BUD",
+    "icao": "LHBP",
+    "name": "Budapest",
+    "city": "Budapest",
+    "country": "Hungary",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "DUB", "icao": "EIDW", "name": "Dublín", "city": "Dublin", "country": "Ireland", "lat": null, "lon": null },
+  {
+    "iata": "KEF",
+    "icao": "BIKF",
+    "name": "Keflavik",
+    "city": "Reykjavik",
+    "country": "Iceland",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "IST",
+    "icao": "LTFM",
+    "name": "Estambul IST",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SAW",
+    "icao": "LTFJ",
+    "name": "Estambul SAW",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "lat": null,
+    "lon": null
+  },
+
+  { "iata": "DXB", "icao": "OMDB", "name": "Dubai", "city": "Dubai", "country": "UAE", "lat": null, "lon": null },
+  {
+    "iata": "AUH",
+    "icao": "OMAA",
+    "name": "Abu Dhabi",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "DOH", "icao": "OTHH", "name": "Doha", "city": "Doha", "country": "Qatar", "lat": null, "lon": null },
+  { "iata": "MCT", "icao": "OOMS", "name": "Mascate", "city": "Muscat", "country": "Oman", "lat": null, "lon": null },
+  {
+    "iata": "RUH",
+    "icao": "OERK",
+    "name": "Riad",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "JED",
+    "icao": "OEJN",
+    "name": "Jeddah",
+    "city": "Jeddah",
+    "country": "Saudi Arabia",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "CAI", "icao": "HECA", "name": "El Cairo", "city": "Cairo", "country": "Egypt", "lat": null, "lon": null },
+  {
+    "iata": "CMN",
+    "icao": "GMMN",
+    "name": "Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "RAK",
+    "icao": "GMMX",
+    "name": "Marrakech",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "TUN", "icao": "DTTA", "name": "Túnez", "city": "Tunis", "country": "Tunisia", "lat": null, "lon": null },
+  { "iata": "ALG", "icao": "DAAG", "name": "Argel", "city": "Algiers", "country": "Algeria", "lat": null, "lon": null },
+  { "iata": "ACC", "icao": "DGAA", "name": "Accra", "city": "Accra", "country": "Ghana", "lat": null, "lon": null },
+  { "iata": "LOS", "icao": "DNMM", "name": "Lagos", "city": "Lagos", "country": "Nigeria", "lat": null, "lon": null },
+  { "iata": "NBO", "icao": "HKJK", "name": "Nairobi", "city": "Nairobi", "country": "Kenya", "lat": null, "lon": null },
+  {
+    "iata": "ADD",
+    "icao": "HAAB",
+    "name": "Addis Abeba",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "JNB",
+    "icao": "FAOR",
+    "name": "Johannesburgo",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CPT",
+    "icao": "FACT",
+    "name": "Ciudad del Cabo",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DUR",
+    "icao": "FALE",
+    "name": "Durban",
+    "city": "Durban",
+    "country": "South Africa",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MRU",
+    "icao": "FIMP",
+    "name": "Mauricio",
+    "city": "Mauritius",
+    "country": "Mauritius",
+    "lat": null,
+    "lon": null
+  },
+
+  {
+    "iata": "HND",
+    "icao": "RJTT",
+    "name": "Tokio Haneda",
+    "city": "Tokyo",
+    "country": "Japan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "NRT",
+    "icao": "RJAA",
+    "name": "Tokio Narita",
+    "city": "Tokyo",
+    "country": "Japan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "KIX",
+    "icao": "RJBB",
+    "name": "Osaka Kansai",
+    "city": "Osaka",
+    "country": "Japan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "NGO",
+    "icao": "RJGG",
+    "name": "Nagoya Chubu",
+    "city": "Nagoya",
+    "country": "Japan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CTS",
+    "icao": "RJCC",
+    "name": "Sapporo New Chitose",
+    "city": "Sapporo",
+    "country": "Japan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "ICN",
+    "icao": "RKSI",
+    "name": "Seúl Incheon",
+    "city": "Seoul",
+    "country": "South Korea",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "GMP",
+    "icao": "RKSS",
+    "name": "Seúl Gimpo",
+    "city": "Seoul",
+    "country": "South Korea",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PEK",
+    "icao": "ZBAA",
+    "name": "Beijing Capital",
+    "city": "Beijing",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PKX",
+    "icao": "ZBAD",
+    "name": "Beijing Daxing",
+    "city": "Beijing",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PVG",
+    "icao": "ZSPD",
+    "name": "Shanghai Pudong",
+    "city": "Shanghai",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SHA",
+    "icao": "ZSSS",
+    "name": "Shanghai Hongqiao",
+    "city": "Shanghai",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CAN",
+    "icao": "ZGGG",
+    "name": "Guangzhou",
+    "city": "Guangzhou",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SZX",
+    "icao": "ZGSZ",
+    "name": "Shenzhen",
+    "city": "Shenzhen",
+    "country": "China",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HKG",
+    "icao": "VHHH",
+    "name": "Hong Kong",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TPE",
+    "icao": "RCTP",
+    "name": "Taipei Taoyuan",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "TSA",
+    "icao": "RCSS",
+    "name": "Taipei Songshan",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BKK",
+    "icao": "VTBS",
+    "name": "Bangkok Suvarnabhumi",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DMK",
+    "icao": "VTBD",
+    "name": "Bangkok Don Mueang",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HKT",
+    "icao": "VTSP",
+    "name": "Phuket",
+    "city": "Phuket",
+    "country": "Thailand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CNX",
+    "icao": "VTCC",
+    "name": "Chiang Mai",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "KUL",
+    "icao": "WMKK",
+    "name": "Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "PEN",
+    "icao": "WMKP",
+    "name": "Penang",
+    "city": "George Town",
+    "country": "Malaysia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SIN",
+    "icao": "WSSS",
+    "name": "Singapore Changi",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CGK",
+    "icao": "WIII",
+    "name": "Jakarta Soekarno-Hatta",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "DPS",
+    "icao": "WADD",
+    "name": "Bali Denpasar",
+    "city": "Denpasar",
+    "country": "Indonesia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MNL",
+    "icao": "RPLL",
+    "name": "Manila",
+    "city": "Manila",
+    "country": "Philippines",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "SGN",
+    "icao": "VVTS",
+    "name": "Ho Chi Minh City",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "HAN", "icao": "VVNB", "name": "Hanoi", "city": "Hanoi", "country": "Vietnam", "lat": null, "lon": null },
+  {
+    "iata": "DAD",
+    "icao": "VVDN",
+    "name": "Da Nang",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "DEL", "icao": "VIDP", "name": "Delhi", "city": "Delhi", "country": "India", "lat": null, "lon": null },
+  { "iata": "BOM", "icao": "VABB", "name": "Mumbai", "city": "Mumbai", "country": "India", "lat": null, "lon": null },
+  {
+    "iata": "BLR",
+    "icao": "VOBL",
+    "name": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "HYD",
+    "icao": "VOHS",
+    "name": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "MAA", "icao": "VOMM", "name": "Chennai", "city": "Chennai", "country": "India", "lat": null, "lon": null },
+  { "iata": "COK", "icao": "VOCI", "name": "Cochin", "city": "Kochi", "country": "India", "lat": null, "lon": null },
+  { "iata": "CCU", "icao": "VECC", "name": "Kolkata", "city": "Kolkata", "country": "India", "lat": null, "lon": null },
+
+  {
+    "iata": "SYD",
+    "icao": "YSSY",
+    "name": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "MEL",
+    "icao": "YMML",
+    "name": "Melbourne",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "BNE",
+    "icao": "YBBN",
+    "name": "Brisbane",
+    "city": "Brisbane",
+    "country": "Australia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "OOL",
+    "icao": "YBCG",
+    "name": "Gold Coast",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "PER", "icao": "YPPH", "name": "Perth", "city": "Perth", "country": "Australia", "lat": null, "lon": null },
+  {
+    "iata": "ADL",
+    "icao": "YPAD",
+    "name": "Adelaide",
+    "city": "Adelaide",
+    "country": "Australia",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "AKL",
+    "icao": "NZAA",
+    "name": "Auckland",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "WLG",
+    "icao": "NZWN",
+    "name": "Wellington",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "iata": "CHC",
+    "icao": "NZCH",
+    "name": "Christchurch",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "lat": null,
+    "lon": null
+  },
+  { "iata": "NAN", "icao": "NFFN", "name": "Nadi", "city": "Nadi", "country": "Fiji", "lat": null, "lon": null },
+  {
+    "iata": "PPT",
+    "icao": "NTAA",
+    "name": "Papeete",
+    "city": "Papeete",
+    "country": "French Polynesia",
+    "lat": null,
+    "lon": null
+  }
+]
